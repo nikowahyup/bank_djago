@@ -53,7 +53,7 @@ class Validator:
 
     @staticmethod
     def validasi_nominal(nominal):
-        if not isinstance(nominal, int):
+        if type(nominal) is not int:
             raise InputTidakValid("Nominal tidak valid")
         if nominal < 10_000:
             raise InputTidakValid("Minimal transaksi adalah Rp10.000")

@@ -175,7 +175,7 @@ class TransaksiService:
         norek_pengirim: str,
         norek_penerima: str,
         pin: str,
-        nominal: str,
+        nominal: int,
         hari_ini: datetime.date | None = None,
     ):
 
