@@ -217,7 +217,7 @@ class TestSetujuiAtauTolakPinjaman:
     @pytest.mark.parametrize(
         "catatan, pesan_error",
         [
-            pytest.param(None, "Catatan tidak boleh kosong", id="catatan None"),
+            pytest.param(None, "Catatan harus berupa kalimat", id="catatan None"),
             pytest.param("", "Catatan tidak boleh kosong", id="catatan kosong"),
             pytest.param("   ", "Catatan tidak boleh kosong", id="catatan spasi"),
         ],

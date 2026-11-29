@@ -231,7 +231,7 @@ class TestAroPokokBunga:
                 0.03,
                 1,
                 datetime.date.today().isoformat(),
-                (datetime.date.today() + datetime.timedelta(days=30)),
+                (datetime.date.today() + datetime.timedelta(days=30)).isoformat(),
                 StatusDeposito.AKTIF,
                 JenisAro.POKOK_BUNGA,
                 1,
